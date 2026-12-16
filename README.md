@@ -84,3 +84,13 @@ Project Status
 Tested successfully with GoldHEN 2.4b19 on PS4 firmware 11.00.
 
 Contributions, technical feedback and compatibility reports are welcome.
+
+## ☕ Support the Project
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/macwindux)
+
+If you find my work useful, you can leave an optional tip to support maintenance, testing and future projects.
+
+PS4 Lapse remains free. All credit for the original exploit and GoldHEN belongs to their respective developers.
+
+Thank you for your support!
