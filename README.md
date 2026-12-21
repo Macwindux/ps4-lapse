@@ -1,5 +1,7 @@
 PS4 Lapse – GoldHEN Updated Host
 
+Version: 1.3
+
 A community-maintained adaptation of zecoxao's PS4 "ntfonto" exploit host, featuring an updated GoldHEN payload.
 
 Overview
@@ -20,7 +22,7 @@ Kernel exploit| Lapse
 Payload| GoldHEN 2.4b19.2 (user-supplied build)
 Execution| Browser-based, automatic payload loading
 
-Previously tested successfully with GoldHEN 2.4b19 on PS4 firmware 11.00. GoldHEN 2.4b19.2 has not yet been tested. Other firmware versions and console configurations have not been verified.
+GoldHEN 2.4b19.2 successfully tested with this host on PS4 firmware 11.00. Other firmware versions and console configurations have not been verified.
 GoldHEN 2.4b18.14 adds firmware 14.02 support; compatibility with this host has not been verified on that firmware.
 
 Usage
@@ -38,6 +40,13 @@ Usage
 5. Verify the loaded GoldHEN version.
 
 Do not intentionally run the exploit again while GoldHEN is already active.
+
+Version History
+
+- v1.3 — Updated GoldHEN to 2.4b19.2; successfully tested on PS4 firmware 11.00.
+- v1.2 — Previous release.
+- v1.1 — Previous release.
+- v1.0 — Initial release.
 
 Changes from the Original
 
@@ -81,7 +90,7 @@ Redistribution of bundled components must comply with their individual licenses 
 
 Project Status
 
-Previously tested successfully with GoldHEN 2.4b19 on PS4 firmware 11.00. GoldHEN 2.4b19.2 has not yet been tested.
+GoldHEN 2.4b19.2 successfully tested with this host on PS4 firmware 11.00.
 
 Contributions, technical feedback and compatibility reports are welcome.
 
