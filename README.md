@@ -17,10 +17,10 @@ Console| PlayStation 4
 Tested firmware| 11.00
 Entry point| CSSFontFace
 Kernel exploit| Lapse
-Payload| GoldHEN 2.4b19 (user-supplied build)
+Payload| GoldHEN 2.4b19.2 (user-supplied build)
 Execution| Browser-based, automatic payload loading
 
-Tested successfully with GoldHEN 2.4b19 on PS4 firmware 11.00. Other firmware versions and console configurations have not been verified.
+Previously tested successfully with GoldHEN 2.4b19 on PS4 firmware 11.00. GoldHEN 2.4b19.2 has not yet been tested. Other firmware versions and console configurations have not been verified.
 GoldHEN 2.4b18.14 adds firmware 14.02 support; compatibility with this host has not been verified on that firmware.
 
 Usage
@@ -81,7 +81,7 @@ Redistribution of bundled components must comply with their individual licenses 
 
 Project Status
 
-Tested successfully with GoldHEN 2.4b19 on PS4 firmware 11.00.
+Previously tested successfully with GoldHEN 2.4b19 on PS4 firmware 11.00. GoldHEN 2.4b19.2 has not yet been tested.
 
 Contributions, technical feedback and compatibility reports are welcome.
 
